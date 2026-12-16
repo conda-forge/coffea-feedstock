@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: coffea
-  version: "2026.11.0"
+  version: "2026.12.0"
   python_min: "3.10"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/coffea-${{ version }}.tar.gz
-  sha256: 2db62c28b98a75a27c1d848762d8d37155ca6b953a62d838d46f9ae311bfbba8
+  sha256: 88a4b932be978e1cd5f8a9d936decb92b63b538cd04de985567bcf4694ba104a
 
 build:
   number: 0
